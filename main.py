@@ -1,4 +1,8 @@
-"""Entry for The Funniest One-Line Text From Your Alarm Clock After the Fifth Snooze."""
+"""Entry for The Funniest One-Line Text From Your Alarm Clock After the Fifth Snooze.
+
+Revision note: last night's plan downgrades item by item until the
+cold-floor apology closes the line.
+"""
 
 import os
 
